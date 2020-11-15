@@ -4,12 +4,14 @@
 # Feasibility Study
 Creation Date: _01/11/2020_
 
-Last Edit Date: _01/11/2020_
+Last Edit Date: _15/11/2020_
 
 ## Table of Contents
 
 1. Executive Summary
 2. Operational Feasibility
+3. Technical Feasibility
+
 
 
 ### Executive Summary
@@ -26,5 +28,10 @@ So, here Comes the powerfulness of our product **Super POS** which will be one o
  * Market owner will have his own dashboard that enables him to see the state of his market.
  * our product will have a desktop app and web app with almost the same UI theme.
 
+### Technical Feasibility
+
+- The proposed solution will consist of 3 main services (Flask-Backend App - Web-Based UI App - Desktop Based UI App).
+- Each of these services will be in an individual repo with its own project details. 
+- Till now, we only have one developer which is not enough but more to come in the future.
 
 
